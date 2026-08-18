@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glazenwasserij Dennis — Ramen, dakkapellen, zonnepanelen &amp; dakgoten in Badhoevedorp</title>
+<meta name="description" content="Glazenwasserij Dennis uit Badhoevedorp: ramen, dakkapellen, zonnepanelen en dakgoten. Vader en zoon, 35 jaar vakmanschap. Vraag vrijblijvend een prijs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#000000;
+    --paper:#FFFFFF;
+    --ash:#F2F2F2;
+    --smoke:#6E6E6E;
+    --hair:rgba(0,0,0,.16);
+    --hair-dark:rgba(255,255,255,.18);
+    --display:'Archivo Black', Impact, sans-serif;
+    --body:'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  ,::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important;}
+  }
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  :focus-visible{outline:3px solid var(--ink);outline-offset:3px;}
+  .contact :focus-visible,.hero :focus-visible{outline-color:var(--paper);}
+
+  .wrap{width:min(1140px,100% - 2.5rem);margin-inline:auto;}
+
+  h1,h2,h3{
+    font-family:var(--display);
+    font-weight:400;
+    text-transform:uppercase;
+    line-height:.94;
+    letter-spacing:-.005em;
+    margin:0;
+  }
+
+  .eyebrow{
+    font-size:.7rem;
+    letter-spacing:.24em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--smoke);
+    margin:0 0 1rem;
+  }
+
+  .btn{
+    display:inline-block;
+    text-decoration:none;
+    font-weight:700;
+    font-size:.82rem;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    padding:1rem 1.6rem;
+    border:2px solid var(--ink);
+    background:var(--ink);
+    color:var(--paper);
+    cursor:pointer;
+    transition:background .18s, color .18s;
+  }
+  .btn:hover{background:var(--paper);color:var(--ink);}
+  .btn--outline{background:transparent;color:var(--ink);}
+  .btn--outline:hover{background:var(--ink);color:var(--paper);}
+  .btn--inverse{background:var(--paper);color:var(--ink);border-color:var(--paper);}
+  .btn--inverse:hover{background:transparent;color:var(--paper);}
+  .btn--inverse-outline{background:transparent;color:var(--paper);border-color:var(--paper);}
+  .btn--inverse-outline:hover{background:var(--paper);color:var(--ink);}
+
+  .topbar{position:sticky;top:0;z-index:60;background:var(--ink);color:var(--paper);}
+  .topbar__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+  .logo{text-decoration:none;line-height:1;}
+  .logo small{
+    display:block;font-family:var(--body);font-size:.58rem;font-weight:700;
+    letter-spacing:.34em;text-transform:uppercase;color:#A0A0A0;margin-bottom:.25rem;
+  }
+  .logo strong{font-family:var(--display);font-weight:400;font-size:1.35rem;text-transform:uppercase;letter-spacing:-.01em;}
+  .topnav{display:none;gap:1.7rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;}
+  .topnav a{text-decoration:none;color:#B8B8B8;}
+  .topnav a:hover{color:var(--paper);}
+  .callbtn{
+    text-decoration:none;font-weight:700;font-size:.78rem;letter-spacing:.1em;
+    text-transform:uppercase;padding:.65rem 1.1rem;border:2px solid var(--paper);
+    color:var(--paper);white-space:nowrap;transition:background .18s,color .18s;
+  }
+  .callbtn:hover{background:var(--paper);color:var(--ink);}
+  @media (min-width:940px){.topnav{display:flex;}}
+
+  .hero{background:var(--ink);color:var(--paper);padding:3.4rem 0 0;}
+  .hero__grid{display:grid;gap:2.6rem;align-items:center;}
+  @media (min-width:980px){.hero__grid{grid-template-columns:1.05fr 1fr;gap:3.6rem;}}
+  .hero h1{font-size:clamp(2.6rem,7.2vw,4.4rem);margin-bottom:1.4rem;}
+  .hero h1 span{display:block;color:#8F8F8F;}
+  .hero .lead{font-size:1.05rem;color:#C4C4C4;max-width:46ch;margin:0 0 1.9rem;}
+  .hero__cta{display:flex;flex-wrap:wrap;gap:.75rem;}
+
+  .spec{border-top:1px solid var(--hair-dark);border-bottom:1px solid var(--hair-dark);margin-top:3rem;}
+  .spec__inner{display:grid;grid-template-columns:repeat(2,1fr);}
+  @media (min-width:820px){.spec__inner{grid-template-columns:repeat(4,1fr);}}
+  .spec__item{padding:1.5rem 1.2rem;border-right:1px solid var(--hair-dark);display:flex;align-items:center;gap:.9rem;}
+  .spec__item:nth-child(2){border-right:0;}
+  .spec__item:nth-child(1),.spec__item:nth-child(2){border-bottom:1px solid var(--hair-dark);}
+  @media (min-width:820px){
+    .spec__item{border-bottom:0 !important;}
+    .spec__item:nth-child(2){border-right:1px solid var(--hair-dark);}
+    .spec__item:last-child{border-right:0;}
+  }
+  .spec__mark{width:30px;height:30px;flex:none;color:var(--paper);}
+  .spec__mark svg{width:100%;height:100%;display:block;}
+  .spec__label{font-family:var(--display);font-size:.98rem;text-transform:uppercase;line-height:1.05;letter-spacing:-.01em;}
+
+  .pane{position:relative;aspect-ratio:4/3.15;overflow:hidden;background:#111;isolation:isolate;border:1px solid var(--hair-dark);}
+  .pane__layer{position:absolute;inset:0;}
+  .pane__layer svg{width:100%;height:100%;display:block;}
+  .pane__layer--dirty{filter:blur(3.5px) grayscale(1) contrast(.62) brightness(.72);}
+  .grime{
+    position:absolute;inset:0;mix-blend-mode:multiply;
+    background:
+      radial-gradient(closest-side at 24% 30%, rgba(80,80,80,.75), transparent 72%),
+      radial-gradient(closest-side at 72% 60%, rgba(95,95,95,.65), transparent 72%),
+      radial-gradient(closest-side at 46% 86%, rgba(70,70,70,.6), transparent 72%),
+      linear-gradient(104deg, rgba(120,120,120,.4) 0 6%, transparent 6% 13%, rgba(120,120,120,.3) 13% 17%, transparent 17% 28%, rgba(120,120,120,.38) 28% 32%, transparent 32%);
+  }
+  .pane__layer--clean{clip-path:inset(0 calc(100% - var(--pos,54%)) 0 0);filter:grayscale(1) contrast(1.18);}
+  .sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg, rgba(255,255,255,.34) 0 11%, transparent 11% 45%, rgba(255,255,255,.18) 45% 51%, transparent 51%);}
+  .mullion{position:absolute;inset:0;pointer-events:none;border:13px solid var(--ink);}
+  .mullion::before,.mullion::after{content:"";position:absolute;background:var(--ink);}
+  .mullion::before{left:50%;top:0;bottom:0;width:9px;transform:translateX(-50%);}
+  .mullion::after{top:50%;left:0;right:0;height:9px;transform:translateY(-50%);}
+  .squeegee{position:absolute;top:0;bottom:0;left:var(--pos,54%);width:3px;transform:translateX(-50%);background:var(--paper);pointer-events:none;box-shadow:0 0 20px rgba(255,255,255,.7);}
+  .squeegee__grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 6px 22px rgba(0,0,0,.6);}
+  .squeegee__grip::before{content:"";width:19px;height:19px;border:3px solid var(--ink);border-left:0;border-bottom:0;transform:rotate(45deg) translateX(-3px);}
+  .pane__range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none;background:transparent;}
+  .pane__range::-webkit-slider-thumb{-webkit-appearance:none;width:58px;height:100%;}
+  .pane__range::-moz-range-thumb{width:58px;height:58px;border:0;background:transparent;}
+  .pane__hint{margin:.9rem 0 0;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#8F8F8F;text-align:center;font-weight:600;}
+
+  .section{padding:4.8rem 0;}
+  .section--ash{background:var(--ash);}
+  .section__head{max-width:54ch;margin-bottom:2.8rem;}
+  .section__head h2{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-bottom:1rem;}
+  .section__head p{color:var(--smoke);margin:0;}
+
+  .services{display:grid;gap:1px;background:var(--hair);border:1px solid var(--hair);}
+  @media (min-width:720px){.services{grid-template-columns:repeat(2,1fr);}}
+  @media (min-width:1020px){.services{grid-template-columns:repeat(4,1fr);}}
+  .service{background:var(--paper);padding:2rem 1.6rem 2.2rem;}
+  .service__mark{width:40px;height:40px;margin-bottom:1.2rem;}
+  .service__mark svg{width:100%;height:100%;display:block;}
+  .service h3{font-size:1.3rem;margin-bottom:.7rem;}
+  .service p{margin:0;font-size:.94rem;color:var(--smoke);}
+
+  .duo{display:grid;gap:2.6rem;align-items:center;}
+  @media (min-width:920px){.duo{grid-template-columns:1fr 1fr;gap:4rem;}}
+  .duo h2{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-bottom:1.2rem;}
+  .duo p{color:var(--smoke);}
+  .duo p strong{color:var(--ink);font-weight:600;}
+  .people{display:grid;gap:1px;background:var(--hair);border:1px solid var(--hair);}
+  @media (min-width:520px){.people{grid-template-columns:1fr 1fr;}}
+  .person{background:var(--paper);padding:1.8rem 1.5rem;}
+  .person__role{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--smoke);margin-bottom:.6rem;}
+  .person h3{font-size:1.5rem;margin-bottom:.5rem;}
+  .person p{margin:0;font-size:.9rem;color:var(--smoke);}
+
+  .steps{display:grid;gap:2rem;counter-reset:step;}
+  @media (min-width:840px){.steps{grid-template-columns:repeat(3,1fr);gap:2.6rem;}}
+  .step{border-top:3px solid var(--ink);padding-top:1.2rem;}
+  .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:block;font-family:var(--display);font-size:1.1rem;color:var(--smoke);margin-bottom:.6rem;}
+  .step h3{font-size:1.2rem;margin-bottom:.5rem;}
+  .step p{margin:0;color:var(--smoke);font-size:.94rem;}
+
+  .area{display:grid;gap:2.6rem;}
+  @media (min-width:920px){.area{grid-template-columns:1.1fr 1fr;align-items:center;gap:4rem;}}
+  .area h2{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-bottom:1rem;}
+  .area p{color:var(--smoke);margin:0;}
+  .placelist{list-style:none;margin:1.7rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.55rem;}
+  .placelist li{border:1px solid var(--ink);padding:.42rem .9rem;font-size:.82rem;letter-spacing:.05em;font-weight:500;}
+  .biz{background:var(--ink);color:var(--paper);padding:2.4rem;}
+  .biz h3{font-size:1.6rem;margin-bottom:1rem;}
+  .biz p{color:#B8B8B8;font-size:.95rem;}
+
+  .contact{background:var(--ink);color:var(--paper);}
+  .contact__grid{display:grid;gap:3.2rem;}
+  @media (min-width:920px){.contact__grid{grid-template-columns:1fr 1fr;gap:4.6rem;}}
+  .contact h2{font-size:clamp(1.9rem,4.6vw,2.9rem);margin-bottom:1rem;}
+  .contact .lead{color:#B8B8B8;max-width:42ch;}
+  .contactlist{list-style:none;padding:0;margin:2.2rem 0 0;}
+  .contactlist li{border-top:1px solid var(--hair-dark);padding:1rem 0;display:flex;justify-content:space-between;gap:1rem;font-size:.95rem;align-items:baseline;}
+  .contactlist .k{color:#8F8F8F;letter-spacing:.16em;text-transform:uppercase;font-size:.68rem;font-weight:700;}
+  .contactlist a{text-decoration:none;font-weight:600;border-bottom:1px solid var(--hair-dark);}
+  .contactlist a:hover{border-color:var(--paper);}
+
+  .field{margin-bottom:1.1rem;}
+  .field label{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:#8F8F8F;margin-bottom:.45rem;font-weight:700;}
+  .field input,.field select,.field textarea{width:100%;background:transparent;border:1px solid #3A3A3A;color:var(--paper);font-family:inherit;font-size:1rem;padding:.82rem .9rem;}
+  .field textarea{min-height:110px;resize:vertical;}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--paper);outline:none;}
+  .field select option{color:#000;}
+  .formnote{font-size:.8rem;color:#8F8F8F;margin:.95rem 0 0;}
+
+  .foot{background:var(--ink);color:#6E6E6E;padding:2.2rem 0;font-size:.84rem;border-top:1px solid var(--hair-dark);}
+  .foot__inner{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;}
+
+  .demo-flag{background:var(--ink);color:var(--paper);text-align:center;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:.6rem 1rem;border-bottom:1px solid var(--hair-dark);}
+</style>
+</head>
+<body>
+
+<div class="demo-flag">Voorbeeldontwerp — gegevens tussen [haken] moeten nog worden ingevuld</div>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="logo" href="#top">
+      <small>Badhoevedorp</small>
+      <strong>Glazenwasserij Dennis</strong>
+    </a>
+    <nav class="topnav" aria-label="Hoofdmenu">
+      <a href="#diensten">Diensten</a>
+      <a href="#overons">Over ons</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#werkgebied">Werkgebied</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="callbtn" href="tel:+31600000000">Bel [06 - 12 34 56 78]</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow" style="color:#8F8F8F;">Vader en zoon · 35 jaar vakmanschap</p>
+        <h1>Ramen, dakkapellen,<br>zonnepanelen<br><span>en dakgoten.</span></h1>
+        <p class="lead">Glazenwasserij Dennis houdt uw glas en goten schoon in Badhoevedorp en omstreken. Vaste ronde, vaste prijs, altijd hetzelfde bekende gezicht voor de deur.</p>
+        <div class="hero__cta">
+          <a class="btn btn--inverse" href="#contact">Vraag een prijs</a>
+          <a class="btn btn--inverse-outline" href="#diensten">Bekijk diensten</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="pane" id="pane">
+          <div class="pane__layer pane__layer--dirty" aria-hidden="true">
+            <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" role="presentation">
+              <defs>
+                <linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#6E6E6E"/>
+                  <stop offset="60%" stop-color="#9A9A9A"/>
+                  <stop offset="100%" stop-color="#C4C4C4"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="320" fill="url(#skyD)"/>
+              <circle cx="312" cy="72" r="30" fill="#B4B4B4"/>
+              <path d="M0 232 L58 232 L58 188 L96 188 L96 232 L150 232 L150 204 L196 204 L196 232 L262 232 L262 176 L308 176 L308 232 L400 232 L400 320 L0 320 Z" fill="#4A4A4A"/>
+              <path d="M58 188 L77 168 L96 188 Z" fill="#3A3A3A"/>
+              <path d="M262 176 L285 154 L308 176 Z" fill="#3A3A3A"/>
+              <rect x="16" y="246" width="18" height="24" fill="#707070"/>
+              <rect x="112" y="252" width="18" height="18" fill="#707070"/>
+              <rect x="332" y="244" width="18" height="26" fill="#707070"/>
+              <ellipse cx="196" cy="272" rx="88" ry="30" fill="#5A5A5A"/>
+            </svg>
+            <div class="grime"></div>
+          </div>
+
+          <div class="pane__layer pane__layer--clean" id="cleanLayer" aria-hidden="true">
+            <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" role="presentation">
+              <defs>
+                <linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F7F7F7"/>
+                  <stop offset="65%" stop-color="#FFFFFF"/>
+                  <stop offset="100%" stop-color="#E8E8E8"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="320" fill="url(#skyC)"/>
+              <circle cx="312" cy="72" r="30" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+              <path d="M0 232 L58 232 L58 188 L96 188 L96 232 L150 232 L150 204 L196 204 L196 232 L262 232 L262 176 L308 176 L308 232 L400 232 L400 320 L0 320 Z" fill="#000000"/>
+              <path d="M58 188 L77 168 L96 188 Z" fill="#2A2A2A"/>
+              <path d="M262 176 L285 154 L308 176 Z" fill="#2A2A2A"/>
+              <rect x="16" y="246" width="18" height="24" fill="#FFFFFF"/>
+              <rect x="112" y="252" width="18" height="18" fill="#FFFFFF"/>
+              <rect x="332" y="244" width="18" height="26" fill="#FFFFFF"/>
+              <ellipse cx="196" cy="272" rx="88" ry="30" fill="#1E1E1E"/>
+            </svg>
+            <div class="sheen"></div>
+          </div>
+
+          <div class="mullion"></div>
+          <div class="squeegee" id="squeegee"><span class="squeegee__grip"></span></div>
+          <input class="pane__range" id="paneRange" type="range" min="0" max="100" value="54"
+                 aria-label="Sleep om het raam schoon te trekken">
+        </div>
+        <p class="pane__hint">← Sleep de trekker →</p>
+      </div>
+    </div>
+
+    <div class="spec">
+      <div class="wrap spec__inner">
+        <div class="spec__item">
+          <span class="spec__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><rect x="5" y="5" width="30" height="30"/><path d="M20 5v30M5 20h30"/></svg>
+          </span>
+          <span class="spec__label">Ramen</span>
+        </div>
+        <div class="spec__item">
+          <span class="spec__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 24 20 10l16 14"/><rect x="11" y="24" width="18" height="11"/></svg>
+          </span>
+          <span class="spec__label">Dakkapellen</span>
+        </div>
+        <div class="spec__item">
+          <span class="spec__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M7 30 12 12h16l5 18z"/><path d="M10.5 21h19M19 12v18"/></svg>
+          </span>
+          <span class="spec__label">Zonnepanelen</span>
+        </div>
+        <div class="spec__item">
+          <span class="spec__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 14h32v8a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M12 14V9M28 14V9"/></svg>
+          </span>
+          <span class="spec__label">Dakgoten</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="diensten">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow">Diensten</p>
+        <h2>Waar we in gespecialiseerd zijn</h2>
+        <p>Voor particulieren en bedrijven in en om Badhoevedorp. Losse beurt of vaste ronde — u bepaalt wat past.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <div class="service__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="5" width="30" height="30"/><path d="M20 5v30M5 20h30"/></svg>
+          </div>
+          <h3>Ramen</h3>
+          <p>Binnen, buiten of allebei. Kozijnen gaan mee, zodat er geen vuil terugloopt over schoon glas.</p>
+        </article>
+        <article class="service">
+          <div class="service__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 24 20 10l16 14"/><rect x="11" y="24" width="18" height="11"/></svg>
+          </div>
+          <h3>Dakkapellen</h3>
+          <p>Lastig bereikbaar glas hoog in de gevel, veilig gedaan vanaf de grond met de waterstok.</p>
+        </article>
+        <article class="service">
+          <div class="service__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 30 12 12h16l5 18z"/><path d="M10.5 21h19M19 12v18"/></svg>
+          </div>
+          <h3>Zonnepanelen</h3>
+          <p>Stof en aanslag kosten rendement. Schoongemaakt zonder krassen of agressieve middelen.</p>
+        </article>
+        <article class="service">
+          <div class="service__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 14h32v8a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M12 14V9M28 14V9"/></svg>
+          </div>
+          <h3>Dakgoten</h3>
+          <p>Bladeren en slib eruit, afvoer gecontroleerd. Voorkomt overlopen en vochtplekken in de gevel.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ash" id="overons">
+    <div class="wrap duo">
+      <div>
+        <p class="eyebrow">Over ons</p>
+        <h2>Vader en zoon,<br>één vaste ploeg</h2>
+        <p><strong>Dennis</strong> staat al 35 jaar aan de ramen. In die tijd heeft hij vrijwel elk type gevel, dakkapel en goot in de omgeving gezien — en weet hij binnen één blik wat een klus vraagt.</p>
+        <p><strong>Dani</strong> werkt inmiddels mee in het bedrijf. Twee man betekent: sneller klaar, en grotere panden zijn geen probleem.</p>
+        <p style="margin-bottom:0;">U krijgt geen wisselende invalkrachten aan de deur. Altijd dezelfde twee, die weten hoe uw huis in elkaar zit.</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <p class="person__role">Oprichter</p>
+          <h3>Dennis</h3>
+          <p>35 jaar ervaring in het vak. Aanspreekpunt voor offertes en planning.</p>
+        </article>
+        <article class="person">
+          <p class="person__role">Vaste kracht</p>
+          <h3>Dani</h3>
+          <p>Zoon van Dennis. Draait mee in de vaste rondes en de grotere klussen.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="werkwijze">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow">Werkwijze</p>
+        <h2>Van aanvraag tot schoon glas</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>U vraagt een prijs</h3>
+          <p>Bellen, appen of het formulier invullen. Geef het adres door en om wat voor woning of pand het gaat.</p>
+        </article>
+        <article class="step">
+          <h3>U krijgt een vaste prijs</h3>
+          <p>Binnen [1 werkdag] weet u wat het kost. Geen verrassingen achteraf, geen voorrijkosten binnen het werkgebied.</p>
+        </article>
+        <article class="step">
+          <h3>Vaste ronde of losse beurt</h3>
+          <p>Bij een vaste ronde komen we automatisch [elke 4 of 8 weken] langs. U hoeft er verder niet meer aan te denken.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ash" id="werkgebied">
+    <div class="wrap area">
+      <div>
+        <p class="eyebrow">Werkgebied</p>
+        <h2>Badhoevedorp<br>en omstreken</h2>
+        <p>Lokale glazenwassers die de straten kennen en de ronde efficiënt lopen. Staat uw plaats er niet bij? Vraag het gerust — vaak is er ruimte in de route.</p>
+        <ul class="placelist">
+          <li>Badhoevedorp</li>
+          <li>Lijnden</li>
+          <li>Zwanenburg</li>
+          <li>Schiphol-Rijk</li>
+          <li>Hoofddorp</li>
+          <li>Amsterdam Nieuw-West</li>
+          <li>Amstelveen</li>
+        </ul>
+      </div>
+      <div class="biz">
+        <h3>Ook voor bedrijven</h3>
+        <p>Winkelpuien, kantoren en praktijkruimtes. Gedaan [voor openingstijd], zodat uw klanten er niets van merken. Vraag naar de mogelijkheden voor een vast contract.</p>
+        <p style="margin-bottom:0;"><a class="btn btn--inverse" href="#contact" style="margin-top:.7rem;">Offerte voor mijn pand</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap contact__grid">
+      <div>
+        <p class="eyebrow" style="color:#8F8F8F;">Contact</p>
+        <h2>Vraag vrijblijvend een prijs</h2>
+        <p class="lead">Even overleggen kan altijd. Bellen of appen gaat het snelst — meestal dezelfde dag antwoord.</p>
+        <ul class="contactlist">
+          <li><span class="k">Telefoon</span><a href="tel:+31600000000">[06 - 12 34 56 78]</a></li>
+          <li><span class="k">E-mail</span><a href="mailto:info@example.nl">[e-mailadres]</a></li>
+          <li><span class="k">Instagram</span><a href="https://www.instagram.com/glazenwasserij.dennis/">@glazenwasserij.dennis</a></li>
+          <li><span class="k">Plaats</span><span>Badhoevedorp</span></li>
+          <li><span class="k">KvK</span><span>[KvK-nummer]</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="field">
+          <label for="naam">Naam</label>
+          <input id="naam" name="naam" type="text" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="tel">Telefoon</label>
+          <input id="tel" name="tel" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="adres">Adres of postcode</label>
+          <input id="adres" name="adres" type="text" autocomplete="postal-code">
+        </div>
+        <div class="field">
+          <label for="dienst">Waar gaat het om?</label>
+          <select id="dienst" name="dienst">
+            <option>Ramen</option>
+            <option>Dakkapel</option>
+            <option>Zonnepanelen</option>
+            <option>Dakgoten</option>
+            <option>Combinatie / anders</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bericht">Toelichting</label>
+          <textarea id="bericht" name="bericht" placeholder="Bijvoorbeeld: tussenwoning, 8 ramen, graag een vaste ronde"></textarea>
+        </div>
+        <button class="btn btn--inverse" type="button" id="verzend">Verstuur aanvraag</button>
+        <p class="formnote" id="formnote">Dit formulier is nog niet gekoppeld — in de definitieve site komen aanvragen binnen op het opgegeven e-mailadres.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <div>Glazenwasserij Dennis — Badhoevedorp</div>
+    <div>Voorbeeldontwerp · nog niet gepubliceerd</div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var range = document.getElementById('paneRange');
+    var clean = document.getElementById('cleanLayer');
+    var sq    = document.getElementById('squeegee');
+
+    function update(){
+      var v = range.value + '%';
+      clean.style.setProperty('--pos', v);
+      sq.style.setProperty('--pos', v);
+    }
+    range.addEventListener('input', update);
+    update();
+
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      var start = 8, end = 54, t0 = null;
+      range.value = start; update();
+      function wipe(ts){
+        if(!t0) t0 = ts;
+        var p = Math.min((ts - t0) / 950, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        range.value = start + (end - start) * eased;
+        update();
+        if(p < 1) requestAnimationFrame(wipe);
+      }
+      setTimeout(function(){ requestAnimationFrame(wipe); }, 350);
+    }
+
+    document.getElementById('verzend').addEventListener('click', function(){
+      document.getElementById('formnote').textContent =
+        'Voorbeeld: in de definitieve site wordt deze aanvraag verstuurd en krijgt u een bevestiging.';
+    });
+  })();
+</script>
+
+</body>
+</html>
